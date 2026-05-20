@@ -1,5 +1,4 @@
 # PI-PIPCET
-# PI-PCET FBTS Simulation
 
 A PyTorch-based simulation framework for studying **polaritonic proton-coupled electron transfer (PI-PCET)** dynamics using the **Forward–Backward Trajectory Solution (FBTS)** method.  
 The code propagates coupled electronic, protonic, photonic, and solvent-coordinate dynamics, while tracking donor/acceptor populations, proton-position observables, solvent motion, and polaritonic free-energy surfaces.
