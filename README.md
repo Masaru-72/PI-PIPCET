@@ -8,7 +8,6 @@ The code propagates coupled electronic, protonic, photonic, and solvent-coordina
 ## Overview
 
 This project models a two-state proton-coupled electron transfer system under optional cavity coupling. The vibronic donor and acceptor states are constructed from a proton basis, reduced into an effective two-level polaritonic Hamiltonian, and propagated using semiclassical FBTS dynamics with Langevin solvent motion.
----
 
 ## Key Features
 
